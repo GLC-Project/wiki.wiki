@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/footer.png)
